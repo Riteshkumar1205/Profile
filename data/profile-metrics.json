@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-10 22:05 UTC",
+  "last_updated": "2026-12-11 22:58 UTC",
   "github": {
     "status": "success",
     "username": "Riteshkumar1205",
-    "public_repos": 34,
+    "public_repos": 35,
     "followers": 5,
     "following": 2,
     "total_stars": 6,
@@ -11,7 +11,7 @@
     "top_languages": [
       {
         "language": "Python",
-        "count": 9
+        "count": 10
       },
       {
         "language": "TypeScript",
@@ -32,17 +32,17 @@
     ],
     "account_created": "2025-06-11T06:06:45Z",
     "bio": null,
-    "repos_fetched": 34,
-    "original_repos": 28
+    "repos_fetched": 35,
+    "original_repos": 29
   },
   "leetcode": {
     "status": "success",
     "username": "RiteshKumar2512",
-    "total_solved": 513,
+    "total_solved": 514,
     "easy_solved": 167,
-    "medium_solved": 261,
+    "medium_solved": 262,
     "hard_solved": 85,
-    "ranking": 211274
+    "ranking": 210517
   },
   "tryhackme": {
     "status": "stale"
