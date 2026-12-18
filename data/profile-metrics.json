@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 12:32 UTC",
+  "last_updated": "2026-12-18 12:08 UTC",
   "github": {
     "status": "success",
     "username": "Riteshkumar1205",
@@ -38,11 +38,11 @@
   "leetcode": {
     "status": "success",
     "username": "RiteshKumar2512",
-    "total_solved": 519,
+    "total_solved": 521,
     "easy_solved": 168,
-    "medium_solved": 265,
-    "hard_solved": 86,
-    "ranking": 206107
+    "medium_solved": 266,
+    "hard_solved": 87,
+    "ranking": 204501
   },
   "tryhackme": {
     "status": "stale"
